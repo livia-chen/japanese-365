@@ -11,11 +11,13 @@
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
     "lucide": "^1.91.0",
     "prettier": "^3.10.3"
   },
   "devDependencies": {
     "@napi-rs/canvas": "^1.2.1",
-    "jsdom": "^31.3.0"
+    "jsdom": "^31.3.0",
+    "playwright-core": "^1.66.0"
   }
 }

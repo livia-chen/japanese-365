@@ -2,7 +2,7 @@ name: Japanese 365 verification
 on:
   push:
     branches: [main]
-    paths: ['data/lessons/**', 'private/feedback/**', 'schema/**', 'config/**', 'web/**', '.github/workflows/verify.yml']
+    paths: ['data/lessons/**', 'data/reference/**', 'private/feedback/**', 'schema/**', 'config/**', 'web/**', '.github/workflows/verify.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,3 +23,11 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm run build
       - run: npm test
+      - run: node browser-ci.mjs
+  access:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node web/access-ci.mjs

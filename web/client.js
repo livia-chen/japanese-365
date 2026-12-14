@@ -22,6 +22,8 @@ import {
   ChevronRight,
   PenLine,
 } from "lucide";
+import { archive } from "./batch.js";
+import { handbook } from "./reference.js";
 import landscape from "./mountain.svg";
 import { schedule, questions, normalize, category } from "./logic.js";
 import { card } from "./card.js";
@@ -87,7 +89,7 @@ let noteDraft = {},
   latest,
   active,
   failure = "",
-  tab = "语法",
+  tab = "专题",
   filter = "",
   query = "",
   draft,
@@ -136,13 +138,18 @@ function derive() {
     ...Object.fromEntries(S.lessons.map((x) => [x.day, x])),
     ...J.imports,
   }).sort((a, b) => b.day - a.day);
-  latest = lessons[0];
+  latest =
+    lessons.find((l) => l.date === today) ??
+    lessons.find((l) => l.date <= today) ??
+    lessons[0];
   studied = (l) =>
     J.study[l.day] ||
     (historyMap[l.day] ? { date: historyMap[l.day].date, reviews: [] } : null);
   due = [];
   weak = [];
   for (let l of lessons) {
+    if (J.mastery?.[l.day] === "待加强")
+      weak.push({ l, id: l.day, topic: l.title, personal: true });
     let d = schedule(studied(l), T.reviewOffsets);
     if (d) due.push({ l, d });
     let h = historyMap[l.day];
@@ -237,6 +244,21 @@ const title = (t, more = "") =>
   '<div class="heading"><h2>' + t + "</h2>" + more + "</div>";
 const tag = (s) => '<span class="tag">' + esc(s) + "</span>";
 const empty = (s) => '<p class="empty">' + s + "</p>";
+const book = handbook({ esc, b, day, icon, tag, $, title, empty });
+let topic, exercise;
+function startDrill(kind, next = false) {
+  exercise = book.drill(topic, kind, next);
+  open(
+    "拓展练习",
+    "<p>" +
+      esc(exercise.prompt) +
+      '</p><input id="practice" placeholder="输入日语答案"><div id="judgement">' +
+      b("核对答案", "judge", "primary wide") +
+      b("查看答案", "reveal", "wide") +
+      "</div>",
+  );
+  $("#practice").focus();
+}
 function rows(list) {
   return (
     list
@@ -311,7 +333,11 @@ function weakList(full) {
                 " 参考答案为 " +
                 esc(w.expected) +
                 "</details>"
-              : b("标为掌握", "resolve:" + w.id, "soft")
+              : b(
+                  "标为掌握",
+                  w.personal ? "master:" + w.id + ":已掌握" : "resolve:" + w.id,
+                  "soft",
+                )
             : "") +
           "</div>",
       )
@@ -323,7 +349,9 @@ function home() {
   return (
     '<div class="hero">' +
     landscape.replace("<svg ", '<svg class="art" ') +
-    '<div class="copy"><div class="eyebrow">最新课程　 /　 DAY ' +
+    '<div class="copy"><div class="eyebrow">' +
+    (latest.date === today ? "今日课程" : "最近课程") +
+    "　 /　 DAY " +
     pad(latest.day) +
     "</div><h1>" +
     esc(latest.title.replace("：", "：\n")) +
@@ -333,7 +361,7 @@ function home() {
     latest.grammar.length +
     " 个语法点　 ·　 " +
     latest.vocabulary.length +
-    " 个词汇</p>" +
+    " 个词汇　 ·　 15–20 分钟</p>" +
     b(icon(BookOpen) + "进入课程", "day:" + latest.day, "primary") +
     b(icon(Layers) + "学习卡片", "card:" + latest.day, "glass") +
     "</div></div>" +
@@ -357,9 +385,12 @@ function home() {
     '" value="' +
     count +
     '"></progress></div>' +
-    title("今日复习", b("复习计划", "nav:3", "link")) +
+    title(
+      "待复习 · " + due.filter((x) => x.d <= today).length,
+      b("复习计划", "nav:3", "link"),
+    ) +
     '<div class="panel">' +
-    reviewList(due.filter((x) => x.d <= today).slice(0, 1)) +
+    reviewList(due.filter((x) => x.d <= today).slice(0, 2)) +
     "</div>" +
     title("薄弱点", tag(weak.length)) +
     '<div class="panel">' +
@@ -393,7 +424,13 @@ function lesson(l) {
     esc(l.title) +
     "</h1><small>" +
     esc(l.date) +
-    "</small>" +
+    "　·　建议 15–20 分钟</small>" +
+    '<div class="related">' +
+    S.reference
+      .filter((t) => t.linkedDays.includes(n))
+      .map((t) => b(icon(Library, 16) + esc(t.title), "ref:" + t.id, "soft"))
+      .join("") +
+    "</div>" +
     (l.goals.join() !== l.grammar.join()
       ? "<h2>学习目标</h2>" + show(l.goals)
       : "") +
@@ -447,6 +484,14 @@ function lesson(l) {
         "<small>" +
         s.reviews.join(" · ") +
         "</small>") +
+    "</div>" +
+    title("掌握程度", tag("自评")) +
+    '<div class="panel mastery">' +
+    ["待加强", "学习中", "已掌握"]
+      .map((m) =>
+        b(m, "master:" + n + ":" + m, J.mastery?.[n] === m ? "primary" : ""),
+      )
+      .join("") +
     "</div>" +
     title("个人笔记", icon(NotebookPen)) +
     '<div class="panel"><textarea id="note" placeholder="记录例句或易错点…">' +
@@ -566,12 +611,15 @@ function index() {
 }
 function results() {
   return active === 2
-    ? index()
+    ? tab === "专题"
+      ? book.list(S.reference, query)
+      : index()
     : '<div class="panel list">' +
         rows(lessons.filter((l) => matches([l, day(l.day), J.notes[l.day]]))) +
         "</div>";
 }
 function page() {
+  if (topic) return book.page(topic);
   if (active === 0) return home();
   if (active === 3)
     return (
@@ -605,6 +653,7 @@ function page() {
         .filter(
           (l) =>
             studied(l) ||
+            J.mastery?.[l.day] ||
             questions(l).some((_, i) => J.results[l.day + ":" + i]),
         )
         .map(
@@ -613,6 +662,8 @@ function page() {
             b(day(l.day) + "　" + esc(l.title), "day:" + l.day, "link") +
             "<small>" +
             esc(studied(l)?.date || "尚未标记学习") +
+            "　" +
+            esc(J.mastery?.[l.day] || "") +
             "　已复习 " +
             (studied(l)?.reviews.length || 0) +
             " 次</small>" +
@@ -626,12 +677,12 @@ function page() {
     title(
       active === 1 ? "每日课程" : "知识库",
       active === 2
-        ? "<div>" +
-            ["语法", "词汇"]
+        ? '<div class="tabs">' +
+            ["专题", "语法", "词汇"]
               .map((t) => b(t, "tab:" + t, t === tab ? "primary" : ""))
               .join("") +
             "</div>"
-        : tag(lessons.length + " 课"),
+        : b(icon(Download) + "批量导出", "batch", "soft"),
     ) +
     '<label class="search">' +
     icon(Search) +
@@ -646,7 +697,10 @@ function render() {
   let l =
     location.hash.startsWith("#day-") &&
     lessons.find((l) => l.day === Number(location.hash.slice(5)));
-  active = l ? 1 : Number(location.hash.slice(1)) || 0;
+  topic = S.reference.find(
+    (t) => location.hash === "#ref-" + encodeURIComponent(t.id),
+  );
+  active = topic ? 2 : l ? 1 : Number(location.hash.slice(1)) || 0;
   app.innerHTML =
     '<header><div class="bar">' +
     b('<span class="logo">日</span> Japanese <em>365</em>', "nav:0", "brand") +
@@ -731,10 +785,12 @@ async function action(target) {
       modal.close();
       break;
     case "nav":
+      if (arg === "2") tab = "专题";
       go(arg);
       break;
     case "search":
-      go(1);
+      tab = "专题";
+      go(2);
       $("#query").focus();
       break;
     case "day":
@@ -749,6 +805,87 @@ async function action(target) {
       tab = arg;
       render();
       break;
+    case "ref":
+      go("ref-" + encodeURIComponent(arg));
+      break;
+    case "drill":
+      startDrill(arg);
+      break;
+    case "again":
+      startDrill(topic.id, true);
+      break;
+    case "judge":
+    case "reveal": {
+      const correct = exercise.options.some(
+        (v) => normalize(v) === normalize($("#practice").value),
+      );
+      $("#practice").disabled = true;
+      $("#judgement").innerHTML =
+        "<strong>" +
+        (op === "reveal" ? "参考答案" : correct ? "回答正确" : "再记一次") +
+        '</strong><p lang="ja">' +
+        esc(exercise.answer) +
+        "</p>" +
+        b("下一题", "again", "primary wide");
+      break;
+    }
+    case "master":
+      await save("mastery", n, i);
+      toast("自评已保存");
+      break;
+    case "batch":
+      open(
+        "批量导出学习卡片",
+        "<small>每课一张 1080 × 1920 PNG，合并为 ZIP。</small>" +
+          b("全选 / 取消全选", "all", "link") +
+          '<div id="checks">' +
+          lessons
+            .map(
+              (l) =>
+                '<label><input checked type="checkbox" value="' +
+                l.day +
+                '">' +
+                day(l.day) +
+                "　" +
+                esc(l.title) +
+                "</label>",
+            )
+            .join("") +
+          "</div>" +
+          b(icon(Download) + "生成压缩包", "pack", "primary wide"),
+      );
+      break;
+    case "all": {
+      const boxes = [...document.querySelectorAll("#checks input")],
+        checked = !boxes.every((x) => x.checked);
+      boxes.forEach((x) => (x.checked = checked));
+      break;
+    }
+    case "pack": {
+      const selected = lessons.filter(
+        (l) => $('#checks input[value="' + l.day + '"]').checked,
+      );
+      const btn = $('[data-go="pack"]');
+      if (!selected.length) {
+        btn.textContent = "请至少选择一课";
+        break;
+      }
+      btn.disabled = true;
+      try {
+        download(
+          await archive(
+            selected,
+            T,
+            (i, total) => (btn.textContent = "生成中 " + i + " / " + total),
+          ),
+          "Japanese365-cards.zip",
+        );
+        btn.textContent = "再次下载 ZIP";
+      } finally {
+        btn.disabled = false;
+      }
+      break;
+    }
     case "star":
       await save("stars", n, !J.stars[n]);
       break;
@@ -912,6 +1049,13 @@ document.onclick = (e) => {
     });
 };
 document.oninput = (e) => {
+  if (e.target.id === "refquery")
+    $("#tables").innerHTML = book.contents(
+      topic,
+      e.target.value,
+      $("#sound")?.value,
+    );
+
   if (e.target.id === "note")
     noteDraft[Number(location.hash.slice(5))] = e.target.value;
   if (e.target.id === "query") {
@@ -925,6 +1069,19 @@ document.oninput = (e) => {
   }
 };
 document.onchange = async (e) => {
+  if (e.target.id === "sound")
+    $("#tables").innerHTML = book.contents(
+      topic,
+      $("#refquery").value,
+      e.target.value,
+    );
+  if (["hour", "minute"].includes(e.target.id))
+    $("#reading").innerHTML = book.clock(
+      topic,
+      +$("#hour").value,
+      +$("#minute").value,
+    );
+
   if (e.target.id === "file" && e.target.files[0]) {
     $("#json").value = await e.target.files[0].text();
     $("#preview").innerHTML = "";
@@ -932,6 +1089,9 @@ document.onchange = async (e) => {
   }
 };
 document.onkeydown = (e) => {
+  if (!e.isComposing && e.key === "Enter" && e.target.id === "practice")
+    $('[data-go="judge"]')?.click();
+
   if (
     !e.isComposing &&
     e.key === "Enter" &&

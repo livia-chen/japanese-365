@@ -52,6 +52,7 @@ export default {
             resolved: {},
             imports: {},
           };
+      data.mastery ??= {};
       if (req.method === "POST") {
         if (
           req.headers.get("origin") !== url.origin ||
@@ -107,7 +108,14 @@ export default {
             );
         } else {
           if (
-            !["notes", "stars", "study", "results", "resolved"].includes(key) ||
+            ![
+              "notes",
+              "stars",
+              "study",
+              "results",
+              "resolved",
+              "mastery",
+            ].includes(key) ||
             typeof id !== "string" ||
             !/^\d+(:.*)?$/s.test(id)
           )
@@ -148,6 +156,8 @@ function validJournal(j) {
   return (
     obj(j) &&
     obj(j.imports) &&
+    (j.mastery === undefined ||
+      all("mastery", (v) => ["待加强", "学习中", "已掌握"].includes(v))) &&
     all("notes", (v) => typeof v === "string") &&
     all("stars", (v) => typeof v === "boolean") &&
     all("resolved", (v) => typeof v === "boolean") &&

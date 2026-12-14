@@ -95,3 +95,44 @@ test("PNG dimensions and repeatability for seed lessons", async () => {
     }
   }
 });
+import { references } from "./reference-build.mjs";
+import { mkdtempSync, cpSync, readFileSync } from "node:fs";
+import { clockReadings } from "./reference.js";
+test("new topics auto-load, invalid time sets fail, every hour/minute combination works", async () => {
+  const s = await (await call()).json();
+  const dir = mkdtempSync("generated/refs-");
+  cpSync(
+    (process.env.SOURCE ||
+      (process.cwd().endsWith("/web") ? ".." : "../../japanese-365")) +
+      "/data/reference",
+    dir,
+    { recursive: true },
+  );
+  const file = dir + "/custom.json";
+  const added = {
+    schemaVersion: 1,
+    id: "new-topic",
+    title: "test",
+    linkedDays: [1],
+    sections: [{ title: "test", rows: [{ dynamic: "abc", pitch: null }] }],
+  };
+  writeFileSync(file, JSON.stringify(added));
+  assert.equal(references(dir, s.lessons).length, s.reference.length + 1);
+  writeFileSync(file, JSON.stringify({ ...added, id: "time" }));
+  assert.throws(() => references(dir, s.lessons));
+  writeFileSync(file, JSON.stringify(added));
+  const time = s.reference.find((t) => t.id === "time");
+  const [hours, minutes] = ["hours", "minutes"].map(
+    (k) => time.sections.find((x) => x.id === k).rows,
+  );
+  assert.equal(hours.length, 13);
+  assert.equal(minutes.length, 60);
+  for (const h of hours)
+    for (const m of minutes) assert(clockReadings(h, m)[0].startsWith(h.kana));
+  assert.deepEqual(clockReadings(hours[4], minutes[0]), ["よじ"]);
+  assert(clockReadings(hours[7], minutes[30]).includes("ななじはん"));
+  assert(clockReadings(hours[9], minutes[10]).includes("くじじっぷん"));
+  minutes[1] = minutes[0];
+  writeFileSync(dir + "/time.json", JSON.stringify(time));
+  assert.throws(() => references(dir, s.lessons));
+});
