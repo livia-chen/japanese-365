@@ -1,0 +1,862 @@
+{
+  "schemaVersion": 1,
+  "id": "time",
+  "title": "时间表达｜時刻と時間",
+  "level": "N5",
+  "linkedDays": [
+    8
+  ],
+  "sections": [
+    {
+      "id": "hours",
+      "title": "完整小时读法（0–12时）",
+      "columns": [
+        "label",
+        "kana",
+        "alternatives",
+        "special"
+      ],
+      "rows": [
+        {
+          "value": 0,
+          "label": "0時",
+          "kana": "れいじ",
+          "pitch": null,
+          "special": false,
+          "alternatives": []
+        },
+        {
+          "value": 1,
+          "label": "1時",
+          "kana": "いちじ",
+          "pitch": null,
+          "special": false,
+          "alternatives": []
+        },
+        {
+          "value": 2,
+          "label": "2時",
+          "kana": "にじ",
+          "pitch": null,
+          "special": false,
+          "alternatives": []
+        },
+        {
+          "value": 3,
+          "label": "3時",
+          "kana": "さんじ",
+          "pitch": null,
+          "special": false,
+          "alternatives": []
+        },
+        {
+          "value": 4,
+          "label": "4時",
+          "kana": "よじ",
+          "pitch": null,
+          "special": true,
+          "alternatives": []
+        },
+        {
+          "value": 5,
+          "label": "5時",
+          "kana": "ごじ",
+          "pitch": null,
+          "special": false,
+          "alternatives": []
+        },
+        {
+          "value": 6,
+          "label": "6時",
+          "kana": "ろくじ",
+          "pitch": null,
+          "special": false,
+          "alternatives": []
+        },
+        {
+          "value": 7,
+          "label": "7時",
+          "kana": "しちじ",
+          "pitch": null,
+          "special": true,
+          "alternatives": [
+            "ななじ"
+          ]
+        },
+        {
+          "value": 8,
+          "label": "8時",
+          "kana": "はちじ",
+          "pitch": null,
+          "special": false,
+          "alternatives": []
+        },
+        {
+          "value": 9,
+          "label": "9時",
+          "kana": "くじ",
+          "pitch": null,
+          "special": true,
+          "alternatives": []
+        },
+        {
+          "value": 10,
+          "label": "10時",
+          "kana": "じゅうじ",
+          "pitch": null,
+          "special": false,
+          "alternatives": []
+        },
+        {
+          "value": 11,
+          "label": "11時",
+          "kana": "じゅういちじ",
+          "pitch": null,
+          "special": false,
+          "alternatives": []
+        },
+        {
+          "value": 12,
+          "label": "12時",
+          "kana": "じゅうにじ",
+          "pitch": null,
+          "special": false,
+          "alternatives": []
+        }
+      ]
+    },
+    {
+      "id": "minutes",
+      "title": "完整分钟读法（0–59分）",
+      "columns": [
+        "label",
+        "kana",
+        "alternatives",
+        "group"
+      ],
+      "rows": [
+        {
+          "value": 0,
+          "label": "0分",
+          "kana": "れいふん",
+          "pitch": null,
+          "alternatives": [
+            "ぜろふん"
+          ],
+          "group": "zero",
+          "special": false,
+          "note": "整点通常省略0分"
+        },
+        {
+          "value": 1,
+          "label": "1分",
+          "kana": "いっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 2,
+          "label": "2分",
+          "kana": "にふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 3,
+          "label": "3分",
+          "kana": "さんぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 4,
+          "label": "4分",
+          "kana": "よんぷん",
+          "pitch": null,
+          "alternatives": [
+            "よんふん"
+          ],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 5,
+          "label": "5分",
+          "kana": "ごふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 6,
+          "label": "6分",
+          "kana": "ろっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 7,
+          "label": "7分",
+          "kana": "ななふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 8,
+          "label": "8分",
+          "kana": "はっぷん",
+          "pitch": null,
+          "alternatives": [
+            "はちふん"
+          ],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 9,
+          "label": "9分",
+          "kana": "きゅうふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 10,
+          "label": "10分",
+          "kana": "じゅっぷん",
+          "pitch": null,
+          "alternatives": [
+            "じっぷん"
+          ],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 11,
+          "label": "11分",
+          "kana": "じゅういっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 12,
+          "label": "12分",
+          "kana": "じゅうにふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 13,
+          "label": "13分",
+          "kana": "じゅうさんぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 14,
+          "label": "14分",
+          "kana": "じゅうよんぷん",
+          "pitch": null,
+          "alternatives": [
+            "じゅうよんふん"
+          ],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 15,
+          "label": "15分",
+          "kana": "じゅうごふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 16,
+          "label": "16分",
+          "kana": "じゅうろっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 17,
+          "label": "17分",
+          "kana": "じゅうななふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 18,
+          "label": "18分",
+          "kana": "じゅうはっぷん",
+          "pitch": null,
+          "alternatives": [
+            "じゅうはちふん"
+          ],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 19,
+          "label": "19分",
+          "kana": "じゅうきゅうふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 20,
+          "label": "20分",
+          "kana": "にじゅっぷん",
+          "pitch": null,
+          "alternatives": [
+            "にじっぷん"
+          ],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 21,
+          "label": "21分",
+          "kana": "にじゅういっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 22,
+          "label": "22分",
+          "kana": "にじゅうにふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 23,
+          "label": "23分",
+          "kana": "にじゅうさんぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 24,
+          "label": "24分",
+          "kana": "にじゅうよんぷん",
+          "pitch": null,
+          "alternatives": [
+            "にじゅうよんふん"
+          ],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 25,
+          "label": "25分",
+          "kana": "にじゅうごふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 26,
+          "label": "26分",
+          "kana": "にじゅうろっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 27,
+          "label": "27分",
+          "kana": "にじゅうななふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 28,
+          "label": "28分",
+          "kana": "にじゅうはっぷん",
+          "pitch": null,
+          "alternatives": [
+            "にじゅうはちふん"
+          ],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 29,
+          "label": "29分",
+          "kana": "にじゅうきゅうふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 30,
+          "label": "30分",
+          "kana": "さんじゅっぷん",
+          "pitch": null,
+          "alternatives": [
+            "さんじっぷん"
+          ],
+          "group": "geminate",
+          "special": true,
+          "note": "也可用半（はん）表示半点"
+        },
+        {
+          "value": 31,
+          "label": "31分",
+          "kana": "さんじゅういっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 32,
+          "label": "32分",
+          "kana": "さんじゅうにふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 33,
+          "label": "33分",
+          "kana": "さんじゅうさんぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 34,
+          "label": "34分",
+          "kana": "さんじゅうよんぷん",
+          "pitch": null,
+          "alternatives": [
+            "さんじゅうよんふん"
+          ],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 35,
+          "label": "35分",
+          "kana": "さんじゅうごふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 36,
+          "label": "36分",
+          "kana": "さんじゅうろっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 37,
+          "label": "37分",
+          "kana": "さんじゅうななふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 38,
+          "label": "38分",
+          "kana": "さんじゅうはっぷん",
+          "pitch": null,
+          "alternatives": [
+            "さんじゅうはちふん"
+          ],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 39,
+          "label": "39分",
+          "kana": "さんじゅうきゅうふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 40,
+          "label": "40分",
+          "kana": "よんじゅっぷん",
+          "pitch": null,
+          "alternatives": [
+            "よんじっぷん"
+          ],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 41,
+          "label": "41分",
+          "kana": "よんじゅういっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 42,
+          "label": "42分",
+          "kana": "よんじゅうにふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 43,
+          "label": "43分",
+          "kana": "よんじゅうさんぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 44,
+          "label": "44分",
+          "kana": "よんじゅうよんぷん",
+          "pitch": null,
+          "alternatives": [
+            "よんじゅうよんふん"
+          ],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 45,
+          "label": "45分",
+          "kana": "よんじゅうごふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 46,
+          "label": "46分",
+          "kana": "よんじゅうろっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 47,
+          "label": "47分",
+          "kana": "よんじゅうななふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 48,
+          "label": "48分",
+          "kana": "よんじゅうはっぷん",
+          "pitch": null,
+          "alternatives": [
+            "よんじゅうはちふん"
+          ],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 49,
+          "label": "49分",
+          "kana": "よんじゅうきゅうふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 50,
+          "label": "50分",
+          "kana": "ごじゅっぷん",
+          "pitch": null,
+          "alternatives": [
+            "ごじっぷん"
+          ],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 51,
+          "label": "51分",
+          "kana": "ごじゅういっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 52,
+          "label": "52分",
+          "kana": "ごじゅうにふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 53,
+          "label": "53分",
+          "kana": "ごじゅうさんぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 54,
+          "label": "54分",
+          "kana": "ごじゅうよんぷん",
+          "pitch": null,
+          "alternatives": [
+            "ごじゅうよんふん"
+          ],
+          "group": "pun",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 55,
+          "label": "55分",
+          "kana": "ごじゅうごふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 56,
+          "label": "56分",
+          "kana": "ごじゅうろっぷん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 57,
+          "label": "57分",
+          "kana": "ごじゅうななふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        },
+        {
+          "value": 58,
+          "label": "58分",
+          "kana": "ごじゅうはっぷん",
+          "pitch": null,
+          "alternatives": [
+            "ごじゅうはちふん"
+          ],
+          "group": "geminate",
+          "special": true,
+          "note": ""
+        },
+        {
+          "value": 59,
+          "label": "59分",
+          "kana": "ごじゅうきゅうふん",
+          "pitch": null,
+          "alternatives": [],
+          "group": "fun",
+          "special": false,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "特殊读法与音变规则",
+      "items": [
+        {
+          "title": "小时",
+          "text": "4時 よじ、7時 しちじ、9時 くじ；7時也可说ななじ。"
+        },
+        {
+          "title": "ふん组",
+          "text": "个位2、5、7、9通常用ふん。"
+        },
+        {
+          "title": "ぷん组",
+          "text": "个位1、3、4、6、8及整十通常用ぷん；1、6、8、整十常发生促音化：いっ・ろっ・はっ・じゅっ。3、4不加促音。"
+        },
+        {
+          "title": "异读",
+          "text": "4分也可读よんふん，8分也可读はちふん；10分可读じっぷん，整十分钟同理。初学优先表中主读法。"
+        },
+        {
+          "title": "半与0分",
+          "text": "7時30分＝7時半；单独30分钟时长一般说30分，不单用半。整点直接说7時。"
+        }
+      ]
+    },
+    {
+      "id": "usage",
+      "title": "用法与常见错误",
+      "items": [
+        {
+          "title": "上午/下午",
+          "text": "午前・午後放在时刻之前：午前7時半、午後4時。"
+        },
+        {
+          "title": "24小时制",
+          "text": "书面时刻常用13–23時；14時＝じゅうよじ，17時通常じゅうしちじ，19時＝じゅうくじ。"
+        },
+        {
+          "title": "时间点与时长",
+          "text": "3時（さんじ）表示三点；3時間（さんじかん）表示三小时；15分既可用于时刻也可表示时长。"
+        },
+        {
+          "title": "提问",
+          "text": "今、何時ですか。何時何分（なんじなんぷん）ですか。"
+        },
+        {
+          "title": "助词",
+          "text": "具体时间点常加に；今日、明日、毎日等相对时间通常不用に；から／まで表示起止。"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "ja": "午前7時半に起きます。",
+      "kana": "ごぜんしちじはんにおきます。",
+      "zh": "上午七点半起床。"
+    },
+    {
+      "ja": "会議は午後4時15分に始まります。",
+      "kana": "かいぎはごごよじじゅうごふんにはじまります。",
+      "zh": "会议下午四点十五分开始。"
+    },
+    {
+      "ja": "9時から11時まで勉強します。",
+      "kana": "くじからじゅういちじまでべんきょうします。",
+      "zh": "从九点学习到十一点。"
+    },
+    {
+      "ja": "電車で30分かかります。",
+      "kana": "でんしゃでさんじゅっぷんかかります。",
+      "zh": "坐电车要30分钟。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "国際交流基金 エリンが挑戦！にほんごできます。第5課 時間の言い方",
+      "url": "https://www.erin.jpf.go.jp/materials/key-phrases/download/erin_lesson05_key-phrases_explanation_zh.pdf"
+    },
+    {
+      "title": "Tofugu: Date and Time (alternative readings)",
+      "url": "https://www.tofugu.com/japanese-grammar/date-and-time/"
+    }
+  ],
+  "pitchNote": "本表核对的是假名读法与音变，不是逐条东京式音调；pitch=null表示未核验，不能显示为⓪。"
+}
