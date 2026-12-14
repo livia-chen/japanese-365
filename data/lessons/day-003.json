@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "day": 3,
+  "date": "2026-12-06",
+  "level": "N5",
+  "title": "动词分类与ます形",
+  "completeness": "summary",
+  "goals": [
+    "一类：词尾变い段＋ます",
+    "二类：去る＋ます；三类：する→します、来る→来ます"
+  ],
+  "grammar": [
+    "一类：词尾变い段＋ます",
+    "二类：去る＋ます；三类：する→します、来る→来ます"
+  ],
+  "vocabulary": [
+    {
+      "word": "行く",
+      "kana": "いく",
+      "meaning": "去",
+      "pitch": null
+    },
+    {
+      "word": "飲む",
+      "kana": "のむ",
+      "meaning": "喝",
+      "pitch": null
+    },
+    {
+      "word": "読む",
+      "kana": "よむ",
+      "meaning": "读",
+      "pitch": null
+    },
+    {
+      "word": "帰る",
+      "kana": "かえる",
+      "meaning": "回去",
+      "pitch": null
+    },
+    {
+      "word": "食べる",
+      "kana": "たべる",
+      "meaning": "吃",
+      "pitch": null
+    },
+    {
+      "word": "起きる",
+      "kana": "おきる",
+      "meaning": "起床",
+      "pitch": null
+    },
+    {
+      "word": "する",
+      "kana": "する",
+      "meaning": "做",
+      "pitch": null
+    },
+    {
+      "word": "来る",
+      "kana": "くる",
+      "meaning": "来",
+      "pitch": null
+    }
+  ],
+  "examples": [
+    {
+      "ja": "本を読みます。",
+      "kana": "ほんをよみます。",
+      "zh": "读书。"
+    },
+    {
+      "ja": "朝起きます。",
+      "kana": "あさおきます。",
+      "zh": "早上起床。"
+    }
+  ],
+  "quiz": [],
+  "card": {
+    "rules": [
+      "一类：词尾变い段＋ます",
+      "二类：去る＋ます；三类：する→します、来る→来ます"
+    ],
+    "tip": "帰る、入る、走る、切る、知る是一类。"
+  },
+  "sourceNote": "历史课程摘要，部分例句与词汇为复习整理，非完整原文；音调未核验。"
+}
