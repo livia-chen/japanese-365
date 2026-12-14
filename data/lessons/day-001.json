@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "day": 1,
+  "date": "2026-12-04",
+  "level": "N5",
+  "title": "は・が：主题与焦点",
+  "completeness": "summary",
+  "goals": [
+    "は提示主题；が标记主语或焦点",
+    "AはBです；AはBが好きです"
+  ],
+  "grammar": [
+    "は提示主题；が标记主语或焦点",
+    "AはBです；AはBが好きです"
+  ],
+  "vocabulary": [
+    {
+      "word": "私",
+      "kana": "わたし",
+      "meaning": "我",
+      "pitch": null
+    },
+    {
+      "word": "会社",
+      "kana": "かいしゃ",
+      "meaning": "公司",
+      "pitch": null
+    },
+    {
+      "word": "会社員",
+      "kana": "かいしゃいん",
+      "meaning": "公司职员",
+      "pitch": null
+    },
+    {
+      "word": "日本語",
+      "kana": "にほんご",
+      "meaning": "日语",
+      "pitch": null
+    },
+    {
+      "word": "好き",
+      "kana": "すき",
+      "meaning": "喜欢",
+      "pitch": null
+    },
+    {
+      "word": "趣味",
+      "kana": "しゅみ",
+      "meaning": "爱好",
+      "pitch": null
+    },
+    {
+      "word": "猫",
+      "kana": "ねこ",
+      "meaning": "猫",
+      "pitch": null
+    },
+    {
+      "word": "本",
+      "kana": "ほん",
+      "meaning": "书",
+      "pitch": null
+    }
+  ],
+  "examples": [
+    {
+      "ja": "私は会社員です。",
+      "kana": "わたしはかいしゃいんです。",
+      "zh": "我是公司职员。"
+    },
+    {
+      "ja": "私は猫が好きです。",
+      "kana": "わたしはねこがすきです。",
+      "zh": "我喜欢猫。"
+    }
+  ],
+  "quiz": [],
+  "card": {
+    "rules": [
+      "は提示主题；が标记主语或焦点",
+      "AはBです；AはBが好きです"
+    ],
+    "tip": "不要把は与が机械等同中文主语。"
+  },
+  "sourceNote": "历史课程摘要，部分例句与词汇为复习整理，非完整原文；音调未核验。"
+}
