@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "id": "particles",
+  "title": "基础助词与地点辨析",
+  "linkedDays": [
+    1,
+    2,
+    6,
+    8,
+    10,
+    11
+  ],
+  "sections": [
+    {
+      "title": "助词用法总表",
+      "columns": [
+        "particle",
+        "usage",
+        "example"
+      ],
+      "rows": [
+        {
+          "particle": "は",
+          "usage": "主题、对比",
+          "example": "私は会社員です。"
+        },
+        {
+          "particle": "が",
+          "usage": "主语、焦点、存在主体",
+          "example": "猫がいます。"
+        },
+        {
+          "particle": "を",
+          "usage": "动作对象、离开地点、经过路径",
+          "example": "本を読む／家を出る／道を歩く"
+        },
+        {
+          "particle": "に",
+          "usage": "存在位置、目的地、具体时间、动作对象等",
+          "example": "会社にいる／7時に起きる／友達に会う"
+        },
+        {
+          "particle": "で",
+          "usage": "动作场所、手段、交通工具",
+          "example": "会社で働く／電車で行く"
+        },
+        {
+          "particle": "へ",
+          "usage": "移动方向",
+          "example": "学校へ行く"
+        },
+        {
+          "particle": "の",
+          "usage": "所属、名词修饰",
+          "example": "私の本"
+        },
+        {
+          "particle": "と",
+          "usage": "共同对象、并列",
+          "example": "友達と行く"
+        },
+        {
+          "particle": "も",
+          "usage": "也",
+          "example": "私も行く"
+        },
+        {
+          "particle": "から",
+          "usage": "起点",
+          "example": "9時から"
+        },
+        {
+          "particle": "まで",
+          "usage": "终点",
+          "example": "5時まで"
+        }
+      ]
+    },
+    {
+      "title": "易混对照",
+      "items": [
+        {
+          "title": "に・で",
+          "text": "地点にいます／あります；地点で动作；目的地に／へ。判断谓语，不仅看中文的‘在’。"
+        }
+      ]
+    }
+  ],
+  "scope": "已学知识的拓展查阅，不代表全部N5知识已掌握",
+  "pitchNote": "未逐条核验东京式音调，不标注音调数字。"
+}
