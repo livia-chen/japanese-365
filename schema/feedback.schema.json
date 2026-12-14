@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "day",
+    "date",
+    "selfAssessment",
+    "quizResult"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "day": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "selfAssessment": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "skill",
+          "status"
+        ],
+        "properties": {
+          "skill": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "mastered",
+              "review",
+              "unknown"
+            ]
+          }
+        }
+      }
+    },
+    "quizResult": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "correct": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "answers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "missed": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}
