@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "day": 6,
+  "date": "2026-12-09",
+  "level": "N5",
+  "title": "存在句与空间位置",
+  "completeness": "summary",
+  "goals": [
+    "地点に主体がいます／あります",
+    "主体は地点にいます／あります；名词の位置词；动作场所用で"
+  ],
+  "grammar": [
+    "地点に主体がいます／あります",
+    "主体は地点にいます／あります；名词の位置词；动作场所用で"
+  ],
+  "vocabulary": [
+    {
+      "word": "ある",
+      "kana": "ある",
+      "meaning": "有（非生命等）",
+      "pitch": null
+    },
+    {
+      "word": "いる",
+      "kana": "いる",
+      "meaning": "有（人和动物等）",
+      "pitch": null
+    },
+    {
+      "word": "上",
+      "kana": "うえ",
+      "meaning": "上",
+      "pitch": null
+    },
+    {
+      "word": "下",
+      "kana": "した",
+      "meaning": "下",
+      "pitch": null
+    },
+    {
+      "word": "中",
+      "kana": "なか",
+      "meaning": "内",
+      "pitch": null
+    },
+    {
+      "word": "前",
+      "kana": "まえ",
+      "meaning": "前",
+      "pitch": null
+    },
+    {
+      "word": "後ろ",
+      "kana": "うしろ",
+      "meaning": "后",
+      "pitch": null
+    },
+    {
+      "word": "隣",
+      "kana": "となり",
+      "meaning": "旁边",
+      "pitch": null
+    },
+    {
+      "word": "近く",
+      "kana": "ちかく",
+      "meaning": "附近",
+      "pitch": null
+    },
+    {
+      "word": "間",
+      "kana": "あいだ",
+      "meaning": "之间",
+      "pitch": null
+    }
+  ],
+  "examples": [
+    {
+      "ja": "駅の近くにカフェがあります。",
+      "kana": "えきのちかくにカフェがあります。",
+      "zh": "车站附近有咖啡馆。"
+    },
+    {
+      "ja": "公園で遊びます。",
+      "kana": "こうえんであそびます。",
+      "zh": "在公园玩。"
+    }
+  ],
+  "quiz": [],
+  "card": {
+    "rules": [
+      "地点に主体がいます／あります",
+      "主体は地点にいます／あります；名词の位置词；动作场所用で"
+    ],
+    "tip": "存在位置に，动作场所で。"
+  },
+  "sourceNote": "历史课程摘要，部分例句与词汇为复习整理，非完整原文；音调未核验。"
+}
