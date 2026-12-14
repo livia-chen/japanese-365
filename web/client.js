@@ -23,6 +23,8 @@ import {
   PenLine,
 } from "lucide";
 import { archive } from "./batch.js";
+import { localRequest } from "./local-journal.js";
+const pagesMode = typeof __PAGES__ !== "undefined" && __PAGES__;
 import { handbook } from "./reference.js";
 import landscape from "./mountain.svg";
 import { schedule, questions, normalize, category } from "./logic.js";
@@ -105,6 +107,7 @@ function toast(message) {
   timer = setTimeout(() => ($("output").hidden = true), 4000);
 }
 async function request(body) {
+  if (pagesMode) return localRequest(body, S);
   let r = await fetch(
     "/api",
     body
@@ -714,7 +717,7 @@ function render() {
     b(icon(Search, 21), "search", "", "搜索") +
     '<button id="sync" data-go="settings" aria-label="同步和数据管理">' +
     icon(failure ? CloudOff : CloudCheck, 21) +
-    (failure ? "同步异常" : "已同步") +
+    (failure ? "读写异常" : pagesMode ? "本机记录" : "已同步") +
     "</button></div></div></header><main>" +
     (l ? lesson(l) : page()) +
     "</main>";
@@ -745,8 +748,8 @@ function settings() {
   draft = null;
   open(
     "数据管理",
-    "<p>仅本人可见 · " +
-      (failure ? esc(failure) : "已同步") +
+    (pagesMode ? "<p>学习记录保存在此浏览器。清理网站数据前请下载备份。" : "<p>仅本人可见 · ") +
+      (failure ? esc(failure) : pagesMode ? "" : "已同步") +
       "</p><small>GitHub " +
       esc(S.commit) +
       " · 数据版本 " +

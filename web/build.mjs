@@ -35,7 +35,7 @@ function load(dir, name) {
 }
 const seed = {
   lessons: load("data/lessons", "lesson"),
-  feedback: load("private/feedback", "feedback"),
+  feedback: process.argv.includes("--pages") ? [] : load("private/feedback", "feedback"),
   theme: read("config/learning.json"),
 };
 if (!seed.lessons.length) throw Error("Empty library");
@@ -53,10 +53,21 @@ fs.writeFileSync("generated/seed.json", JSON.stringify(seed));
 const js = await build({
   loader: { ".svg": "text" },
   entryPoints: ["client.js"],
+  define: { __PAGES__: String(process.argv.includes("--pages")) },
   bundle: true,
   minify: true,
   write: false,
 });
+if (process.argv.includes("--pages")) {
+  const out = "dist/pages";
+  fs.mkdirSync(out, { recursive: true });
+  fs.copyFileSync("index.html", out + "/index.html");
+  fs.copyFileSync("style.css", out + "/style.css");
+  fs.writeFileSync(out + "/app.js", js.outputFiles[0].text);
+  fs.writeFileSync(out + "/courses.json", JSON.stringify(seed));
+  console.log(seed.commit, seed.lessons.length, "public lessons");
+  process.exit(0);
+}
 fs.writeFileSync(
   "generated/ui.json",
   JSON.stringify({

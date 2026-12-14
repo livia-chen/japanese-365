@@ -1,0 +1,51 @@
+name: GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths: ['data/lessons/**', 'data/reference/**', 'config/**', 'schema/**', 'web/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund
+        working-directory: web
+      - run: node build.mjs --pages && node pages-test.mjs
+        working-directory: web
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist/pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Check published assets and commit
+        env:
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for asset in index.html app.js style.css courses.json; do
+            curl --fail --silent --show-error --retry 3 "${SITE_URL%/}/$asset" -o "$RUNNER_TEMP/$asset"
+          done
+          jq -e --arg sha "$GITHUB_SHA" '.commit as $c | ($sha | startswith($c)) and (.feedback == []) and (.lessons | length > 0)' "$RUNNER_TEMP/courses.json"
