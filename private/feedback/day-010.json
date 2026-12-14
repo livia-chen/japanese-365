@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "day": 10,
+  "date": "2026-12-13",
+  "selfAssessment": [
+    {
+      "skill": "一类动词て形五组规律",
+      "status": "mastered"
+    },
+    {
+      "skill": "って与んで",
+      "status": "mastered"
+    },
+    {
+      "skill": "く・ぐ・す变形",
+      "status": "mastered"
+    },
+    {
+      "skill": "行く→行って",
+      "status": "mastered"
+    },
+    {
+      "skill": "てください",
+      "status": "mastered"
+    }
+  ],
+  "quizResult": {
+    "correct": 4,
+    "total": 5,
+    "answers": [
+      "買って",
+      "読んで",
+      "行って",
+      "名前を書いてください",
+      "でに"
+    ],
+    "missed": [
+      {
+        "question": 5,
+        "topic": "地点助词に・で",
+        "submitted": "で／に",
+        "expected": "に／で"
+      }
+    ]
+  }
+}
