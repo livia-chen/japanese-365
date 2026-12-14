@@ -889,3 +889,33 @@ td:empty {
     display: block;
   }
 }
+.ref-grid > *,
+.ref-section,
+#tables,
+.scroll-table,
+.lab,
+.picker label {
+  min-width: 0;
+  max-width: 100%;
+}
+.scroll-table {
+  width: 100%;
+  contain: inline-size;
+  overscroll-behavior-inline: contain;
+}
+@media (max-width: 960px) {
+  .ref-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ref-grid > section {
+    grid-row: auto;
+  }
+  .ref-grid aside {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  }
+  .ref-grid aside .panel {
+    min-width: 0;
+  }
+}

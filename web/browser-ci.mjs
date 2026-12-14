@@ -41,13 +41,32 @@ try {
         .locator('[data-go="' + key + '"]')
         .first()
         .click();
-    const fits = async () =>
+    const fits = async () => {
+      const extra = await page.evaluate(() =>
+        [...document.querySelectorAll("body *")]
+          .filter(
+            (e) =>
+              e.getBoundingClientRect().right > innerWidth + 1 &&
+              !e.closest(".scroll-table"),
+          )
+          .map(
+            (e) =>
+              e.nodeName +
+              "." +
+              e.className +
+              ":" +
+              Math.round(e.getBoundingClientRect().right),
+          )
+          .slice(0, 18),
+      );
+      if (extra.length) console.log("overflow elements", JSON.stringify(extra));
       assert(
         await page.evaluate(
           () => document.documentElement.scrollWidth <= innerWidth,
         ),
         "document overflow " + width + " " + new URL(page.url()).hash,
       );
+    };
     await page.goto(origin + "/");
     await page.waitForSelector(".hero");
     await fits();
