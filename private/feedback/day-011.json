@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "day": 11,
+  "date": "2026-12-14",
+  "selfAssessment": [
+    {
+      "skill": "二类去る加て",
+      "status": "mastered"
+    },
+    {
+      "skill": "する与来る特殊变形",
+      "status": "mastered"
+    },
+    {
+      "skill": "着る与切る",
+      "status": "mastered"
+    },
+    {
+      "skill": "て形连接连续动作",
+      "status": "mastered"
+    },
+    {
+      "skill": "时态通常由句尾决定",
+      "status": "mastered"
+    }
+  ],
+  "quizResult": null
+}
