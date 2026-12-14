@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "id": "frequency",
+  "title": "频率副词与肯否搭配",
+  "linkedDays": [
+    9
+  ],
+  "sections": [
+    {
+      "title": "常见程度顺序（不赋固定百分比）",
+      "columns": [
+        "word",
+        "meaning",
+        "example"
+      ],
+      "rows": [
+        {
+          "word": "いつも",
+          "meaning": "总是",
+          "example": "いつも朝ご飯を食べます。"
+        },
+        {
+          "word": "よく",
+          "meaning": "经常",
+          "example": "よく本を読みます。"
+        },
+        {
+          "word": "時々",
+          "meaning": "有时",
+          "example": "時々散歩します。"
+        },
+        {
+          "word": "たまに",
+          "meaning": "偶尔（拓展）",
+          "example": "たまに映画を見ます。"
+        },
+        {
+          "word": "あまり",
+          "meaning": "不太",
+          "example": "あまりテレビを見ません。"
+        },
+        {
+          "word": "ほとんど",
+          "meaning": "几乎不（拓展）",
+          "example": "ほとんど行きません。"
+        },
+        {
+          "word": "全然",
+          "meaning": "完全不",
+          "example": "全然分かりません。"
+        }
+      ]
+    },
+    {
+      "title": "搭配",
+      "items": [
+        {
+          "title": "N5优先用法",
+          "text": "あまり／全然常与否定搭配；现代口语也有全然大丈夫等肯定表达。"
+        }
+      ]
+    }
+  ],
+  "scope": "已学知识的拓展查阅，不代表全部N5知识已掌握",
+  "pitchNote": "未逐条核验东京式音调，不标注音调数字。"
+}
