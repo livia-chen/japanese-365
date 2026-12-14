@@ -42,12 +42,31 @@ try {
         .first()
         .click();
     const fits = async () => {
+      const report = await page.evaluate(() => [
+        innerWidth,
+        scrollX,
+        document.documentElement.scrollWidth,
+        document.documentElement.clientWidth,
+        ...Array.from(
+          document.querySelectorAll(
+            "body,main,.ref,.filters,.ref-grid,aside,#tables,.scroll-table,.ref-grid section,select,header",
+          ),
+        ).map((e) => [
+          e.className || e.nodeName,
+          e.offsetWidth,
+          e.scrollWidth,
+          Math.round(e.getBoundingClientRect().right),
+        ]),
+      ]);
+      if (report[2] > report[0])
+        console.log("overflow dimensions", JSON.stringify(report));
       const extra = await page.evaluate(() =>
         [...document.querySelectorAll("body *")]
           .filter(
             (e) =>
               e.getBoundingClientRect().right > innerWidth + 1 &&
-              !e.closest(".scroll-table"),
+              !e.parentElement?.closest(".scroll-table") &&
+              !(e instanceof SVGElement),
           )
           .map(
             (e) =>

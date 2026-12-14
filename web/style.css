@@ -919,3 +919,19 @@ td:empty {
     min-width: 0;
   }
 }
+.ref-section {
+  min-width: 0;
+  width: 100%;
+}
+.scroll-table {
+  contain: layout inline-size paint;
+}
+.ref-grid > section {
+  inline-size: 100%;
+}
+.ref .filters {
+  min-width: 0;
+}
+.ref select {
+  max-inline-size: 100%;
+}
