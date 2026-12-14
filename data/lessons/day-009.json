@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "day": 9,
+  "date": "2026-12-12",
+  "level": "N5",
+  "title": "频率副词与生活习惯",
+  "completeness": "summary",
+  "goals": [
+    "いつも／よく／時々通常与肯定搭配",
+    "あまり／全然在N5常见搭配中与否定连用"
+  ],
+  "grammar": [
+    "いつも／よく／時々通常与肯定搭配",
+    "あまり／全然在N5常见搭配中与否定连用"
+  ],
+  "vocabulary": [
+    {
+      "word": "いつも",
+      "kana": "いつも",
+      "meaning": "总是",
+      "pitch": null
+    },
+    {
+      "word": "よく",
+      "kana": "よく",
+      "meaning": "经常",
+      "pitch": null
+    },
+    {
+      "word": "時々",
+      "kana": "ときどき",
+      "meaning": "有时",
+      "pitch": null
+    },
+    {
+      "word": "あまり",
+      "kana": "あまり",
+      "meaning": "不太",
+      "pitch": null
+    },
+    {
+      "word": "全然",
+      "kana": "ぜんぜん",
+      "meaning": "完全不",
+      "pitch": null
+    },
+    {
+      "word": "散歩",
+      "kana": "さんぽ",
+      "meaning": "散步",
+      "pitch": null
+    },
+    {
+      "word": "運動",
+      "kana": "うんどう",
+      "meaning": "运动",
+      "pitch": null
+    },
+    {
+      "word": "週末",
+      "kana": "しゅうまつ",
+      "meaning": "周末",
+      "pitch": null
+    },
+    {
+      "word": "旅行",
+      "kana": "りょこう",
+      "meaning": "旅行",
+      "pitch": null
+    },
+    {
+      "word": "音楽",
+      "kana": "おんがく",
+      "meaning": "音乐",
+      "pitch": null
+    }
+  ],
+  "examples": [
+    {
+      "ja": "週末はあまりテレビを見ません。",
+      "kana": "しゅうまつはあまりテレビをみません。",
+      "zh": "周末不太看电视。"
+    },
+    {
+      "ja": "よく音楽を聞きます。",
+      "kana": "よくおんがくをききます。",
+      "zh": "经常听音乐。"
+    }
+  ],
+  "quiz": [],
+  "card": {
+    "rules": [
+      "いつも／よく／時々通常与肯定搭配",
+      "あまり／全然在N5常见搭配中与否定连用"
+    ],
+    "tip": "あまり～ません；不要机械使用肯定。"
+  },
+  "sourceNote": "历史课程摘要，部分例句与词汇为复习整理，非完整原文；音调未核验。"
+}
