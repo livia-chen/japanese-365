@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "day": 4,
+  "date": "2026-12-07",
+  "level": "N5",
+  "title": "动词礼貌体四种形式",
+  "completeness": "summary",
+  "goals": [
+    "ます／ません：非过去肯定／否定",
+    "ました／ませんでした：过去肯定／否定"
+  ],
+  "grammar": [
+    "ます／ません：非过去肯定／否定",
+    "ました／ませんでした：过去肯定／否定"
+  ],
+  "vocabulary": [
+    {
+      "word": "昨日",
+      "kana": "きのう",
+      "meaning": "昨天",
+      "pitch": null
+    },
+    {
+      "word": "今日",
+      "kana": "きょう",
+      "meaning": "今天",
+      "pitch": null
+    },
+    {
+      "word": "明日",
+      "kana": "あした",
+      "meaning": "明天",
+      "pitch": null
+    },
+    {
+      "word": "毎日",
+      "kana": "まいにち",
+      "meaning": "每天",
+      "pitch": null
+    },
+    {
+      "word": "買う",
+      "kana": "かう",
+      "meaning": "买",
+      "pitch": null
+    },
+    {
+      "word": "会う",
+      "kana": "あう",
+      "meaning": "见面",
+      "pitch": null
+    },
+    {
+      "word": "寝る",
+      "kana": "ねる",
+      "meaning": "睡觉",
+      "pitch": null
+    },
+    {
+      "word": "休む",
+      "kana": "やすむ",
+      "meaning": "休息",
+      "pitch": null
+    }
+  ],
+  "examples": [
+    {
+      "ja": "昨日、友達に会いました。",
+      "kana": "きのう、ともだちにあいました。",
+      "zh": "昨天见了朋友。"
+    },
+    {
+      "ja": "今日は休みません。",
+      "kana": "きょうはやすみません。",
+      "zh": "今天不休息。"
+    }
+  ],
+  "quiz": [],
+  "card": {
+    "rules": [
+      "ます／ません：非过去肯定／否定",
+      "ました／ませんでした：过去肯定／否定"
+    ],
+    "tip": "昨日・今日・明日・毎日通常不接に。"
+  },
+  "sourceNote": "历史课程摘要，部分例句与词汇为复习整理，非完整原文；音调未核验。"
+}
