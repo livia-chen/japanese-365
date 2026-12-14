@@ -1,0 +1,30 @@
+{
+  "name": "清透蓝灰",
+  "background": "#F5F8FC",
+  "ink": "#243B53",
+  "accent": "#467BC4",
+  "soft": "#E3ECF8",
+  "secondary": "#74859B",
+  "aspectRatio": "9:16",
+  "export": {
+    "format": "png",
+    "width": 1080,
+    "height": 1920
+  },
+  "sections": [
+    "day",
+    "title",
+    "rules",
+    "examples",
+    "pitchIfVerified",
+    "tip"
+  ],
+  "reviewOffsets": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "timezone": "Asia/Shanghai"
+}
