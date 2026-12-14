@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "day": 8,
+  "date": "2026-12-11",
+  "level": "N5",
+  "title": "时间表达与日程",
+  "completeness": "summary",
+  "goals": [
+    "具体时刻＋に；相对时间通常不接に",
+    "から／まで表示起止；4時よじ、7時しちじ、9時くじ"
+  ],
+  "grammar": [
+    "具体时刻＋に；相对时间通常不接に",
+    "から／まで表示起止；4時よじ、7時しちじ、9時くじ"
+  ],
+  "vocabulary": [
+    {
+      "word": "今",
+      "kana": "いま",
+      "meaning": "现在",
+      "pitch": null
+    },
+    {
+      "word": "朝",
+      "kana": "あさ",
+      "meaning": "早晨",
+      "pitch": null
+    },
+    {
+      "word": "昼",
+      "kana": "ひる",
+      "meaning": "中午",
+      "pitch": null
+    },
+    {
+      "word": "夜",
+      "kana": "よる",
+      "meaning": "晚上",
+      "pitch": null
+    },
+    {
+      "word": "午前",
+      "kana": "ごぜん",
+      "meaning": "上午",
+      "pitch": null
+    },
+    {
+      "word": "午後",
+      "kana": "ごご",
+      "meaning": "下午",
+      "pitch": null
+    },
+    {
+      "word": "会議",
+      "kana": "かいぎ",
+      "meaning": "会议",
+      "pitch": null
+    },
+    {
+      "word": "始まる",
+      "kana": "はじまる",
+      "meaning": "开始",
+      "pitch": null
+    },
+    {
+      "word": "終わる",
+      "kana": "おわる",
+      "meaning": "结束",
+      "pitch": null
+    },
+    {
+      "word": "何時",
+      "kana": "なんじ",
+      "meaning": "几点",
+      "pitch": null
+    }
+  ],
+  "examples": [
+    {
+      "ja": "会議は9時に始まります。",
+      "kana": "かいぎはくじにはじまります。",
+      "zh": "会议九点开始。"
+    },
+    {
+      "ja": "9時から5時まで働きます。",
+      "kana": "くじからごじまではたらきます。",
+      "zh": "从九点工作到五点。"
+    }
+  ],
+  "quiz": [],
+  "card": {
+    "rules": [
+      "具体时刻＋に；相对时间通常不接に",
+      "から／まで表示起止；4時よじ、7時しちじ、9時くじ"
+    ],
+    "tip": "半表示半点；注意4、7、9时的特殊读法。"
+  },
+  "sourceNote": "历史课程摘要，部分例句与词汇为复习整理，非完整原文；音调未核验。"
+}
