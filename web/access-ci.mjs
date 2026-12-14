@@ -4,6 +4,9 @@ const host = "https://japanese-365-lc.violor1989.chatgpt.site";
 for (const path of ["/", "/api", "/app.js", "/private/feedback/day-011.json"]) {
   const r = await fetch(host + path, {
     redirect: "manual",
+    headers: {
+      Accept: path === "/" ? "text/html,application/xhtml+xml" : "*/*",
+    },
     signal: AbortSignal.timeout(20000),
   });
   const redirect = [301, 302, 303, 307, 308].includes(r.status);
