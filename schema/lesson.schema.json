@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Japanese 365 lesson",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "day",
+    "date",
+    "level",
+    "title",
+    "completeness",
+    "goals",
+    "grammar",
+    "vocabulary",
+    "examples",
+    "quiz",
+    "card"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "day": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "level": {
+      "enum": [
+        "N5",
+        "N4",
+        "N3",
+        "N2",
+        "N1"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "completeness": {
+      "enum": [
+        "summary",
+        "full"
+      ]
+    },
+    "goals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "grammar": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "vocabulary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "word",
+          "kana",
+          "meaning",
+          "pitch"
+        ],
+        "properties": {
+          "word": {
+            "type": "string"
+          },
+          "kana": {
+            "type": "string"
+          },
+          "meaning": {
+            "type": "string"
+          },
+          "pitch": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "examples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ja",
+          "zh"
+        ],
+        "properties": {
+          "ja": {
+            "type": "string"
+          },
+          "zh": {
+            "type": "string"
+          },
+          "kana": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "quiz": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "question",
+          "answer"
+        ],
+        "properties": {
+          "question": {
+            "type": "string"
+          },
+          "answer": {
+            "type": "string"
+          },
+          "explanation": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "card": {
+      "type": "object",
+      "required": [
+        "rules",
+        "tip"
+      ],
+      "properties": {
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tip": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
