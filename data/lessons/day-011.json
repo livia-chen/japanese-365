@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "day": 11,
+  "date": "2026-12-14",
+  "level": "N5",
+  "title": "动词て形②：二类、三类与连续动作",
+  "completeness": "summary",
+  "goals": [
+    "二类去る＋て；する→して；来る（くる）→来て（きて）",
+    "～て、～て、～ます连接顺序动作；整体时态通常由句尾决定"
+  ],
+  "grammar": [
+    "二类去る＋て；する→して；来る（くる）→来て（きて）",
+    "～て、～て、～ます连接顺序动作；整体时态通常由句尾决定"
+  ],
+  "vocabulary": [
+    {
+      "word": "起きる",
+      "kana": "おきる",
+      "meaning": "起床",
+      "pitch": null
+    },
+    {
+      "word": "食べる",
+      "kana": "たべる",
+      "meaning": "吃",
+      "pitch": null
+    },
+    {
+      "word": "浴びる",
+      "kana": "あびる",
+      "meaning": "淋",
+      "pitch": null
+    },
+    {
+      "word": "着る",
+      "kana": "きる",
+      "meaning": "穿",
+      "pitch": null
+    },
+    {
+      "word": "出る",
+      "kana": "でる",
+      "meaning": "出去",
+      "pitch": null
+    },
+    {
+      "word": "寝る",
+      "kana": "ねる",
+      "meaning": "睡觉",
+      "pitch": null
+    },
+    {
+      "word": "する",
+      "kana": "する",
+      "meaning": "做",
+      "pitch": null
+    },
+    {
+      "word": "来る",
+      "kana": "くる",
+      "meaning": "来",
+      "pitch": null
+    },
+    {
+      "word": "勉強する",
+      "kana": "べんきょうする",
+      "meaning": "学习",
+      "pitch": null
+    }
+  ],
+  "examples": [
+    {
+      "ja": "朝ご飯を食べて、会社に行きます。",
+      "kana": "あさごはんをたべて、かいしゃにいきます。",
+      "zh": "吃早餐然后去公司。"
+    },
+    {
+      "ja": "会社で仕事をして、家に帰ります。",
+      "kana": "かいしゃでしごとをして、いえにかえります。",
+      "zh": "在公司工作然后回家。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "起きる的て形",
+      "answer": "起きて",
+      "explanation": "二类去る加て"
+    },
+    {
+      "question": "来る的て形",
+      "answer": "来て",
+      "explanation": "くる→きて"
+    },
+    {
+      "question": "着る与切る的て形",
+      "answer": "着て／切って",
+      "explanation": "二类与一类不同"
+    },
+    {
+      "question": "吃早餐，然后去公司",
+      "answer": "朝ご飯を食べて、会社に行きます。",
+      "explanation": "て形连接连续动作"
+    },
+    {
+      "question": "会社 □ 仕事をして、家 □ 帰ります。家 □ 猫がいます。",
+      "answer": "で／に／に",
+      "explanation": "目的地也可用へ"
+    }
+  ],
+  "card": {
+    "rules": [
+      "二类去る＋て；する→して；来る（くる）→来て（きて）",
+      "～て、～て、～ます连接顺序动作；整体时态通常由句尾决定"
+    ],
+    "tip": "着る→着て；切る→切って。"
+  },
+  "sourceNote": "依据当前课程整理，音调未核验故留空。"
+}
