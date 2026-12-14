@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "id": "verb-forms",
+  "title": "动词分类与变形总表",
+  "linkedDays": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "sections": [
+    {
+      "title": "一类九种词尾与例外",
+      "columns": [
+        "ending",
+        "dictionary",
+        "polite",
+        "te"
+      ],
+      "rows": [
+        {
+          "ending": "う",
+          "dictionary": "買う",
+          "polite": "買います",
+          "te": "買って"
+        },
+        {
+          "ending": "つ",
+          "dictionary": "待つ",
+          "polite": "待ちます",
+          "te": "待って"
+        },
+        {
+          "ending": "る",
+          "dictionary": "帰る",
+          "polite": "帰ります",
+          "te": "帰って"
+        },
+        {
+          "ending": "む",
+          "dictionary": "読む",
+          "polite": "読みます",
+          "te": "読んで"
+        },
+        {
+          "ending": "ぶ",
+          "dictionary": "遊ぶ",
+          "polite": "遊びます",
+          "te": "遊んで"
+        },
+        {
+          "ending": "ぬ",
+          "dictionary": "死ぬ",
+          "polite": "死にます",
+          "te": "死んで"
+        },
+        {
+          "ending": "く",
+          "dictionary": "書く",
+          "polite": "書きます",
+          "te": "書いて"
+        },
+        {
+          "ending": "ぐ",
+          "dictionary": "泳ぐ",
+          "polite": "泳ぎます",
+          "te": "泳いで"
+        },
+        {
+          "ending": "す",
+          "dictionary": "話す",
+          "polite": "話します",
+          "te": "話して"
+        },
+        {
+          "ending": "例外",
+          "dictionary": "行く",
+          "polite": "行きます",
+          "te": "行って"
+        }
+      ]
+    },
+    {
+      "title": "二类及三类",
+      "columns": [
+        "dictionary",
+        "polite",
+        "te"
+      ],
+      "rows": [
+        {
+          "dictionary": "食べる",
+          "polite": "食べます",
+          "te": "食べて"
+        },
+        {
+          "dictionary": "起きる",
+          "polite": "起きます",
+          "te": "起きて"
+        },
+        {
+          "dictionary": "着る",
+          "polite": "着ます",
+          "te": "着て"
+        },
+        {
+          "dictionary": "する",
+          "polite": "します",
+          "te": "して"
+        },
+        {
+          "dictionary": "来る（くる）",
+          "polite": "来ます（きます）",
+          "te": "来て（きて）"
+        }
+      ]
+    },
+    {
+      "title": "礼貌体四种形式",
+      "columns": [
+        "form",
+        "example"
+      ],
+      "rows": [
+        {
+          "form": "非过去肯定",
+          "example": "読みます"
+        },
+        {
+          "form": "非过去否定",
+          "example": "読みません"
+        },
+        {
+          "form": "过去肯定",
+          "example": "読みました"
+        },
+        {
+          "form": "过去否定",
+          "example": "読みませんでした"
+        }
+      ]
+    },
+    {
+      "title": "易错点",
+      "items": [
+        {
+          "title": "词尾る不代表二类",
+          "text": "帰る、入る、走る、切る、知る属于一类；着る属于二类。"
+        }
+      ]
+    }
+  ],
+  "scope": "已学知识的拓展查阅，不代表全部N5知识已掌握",
+  "pitchNote": "未逐条核验东京式音调，不标注音调数字。"
+}
